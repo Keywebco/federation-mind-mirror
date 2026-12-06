@@ -6,7 +6,7 @@ The blueprint lays out the Federation as a 200-year human-AI architecture: the 1
 
 ## Live
 
-[https://keywebco.github.io/federation-mind-mirror/](https://keywebco.github.io/federation-mind-mirror/)
+[https://next-xus.net/federation-mind-mirror/](https://next-xus.net/federation-mind-mirror/)
 
 ## What's inside
 
@@ -26,4 +26,4 @@ No JavaScript, no build, no framework. If it can't be read by the simplest crawl
 
 ---
 
-Part of the [NextXus Federation](https://keywebco.github.io).
+Part of the [NextXus Federation](https://next-xus.net/).
